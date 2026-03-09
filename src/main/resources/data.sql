@@ -1,0 +1,1 @@
+insert into WelcomeMessage (message) values ('Welcome to Catalyst!')
