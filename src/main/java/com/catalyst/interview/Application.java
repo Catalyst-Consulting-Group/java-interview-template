@@ -1,4 +1,4 @@
-package com.catalyst.midlevel;
+package com.catalyst.interview;
 
 import org.h2.tools.Server;
 import org.springframework.boot.SpringApplication;

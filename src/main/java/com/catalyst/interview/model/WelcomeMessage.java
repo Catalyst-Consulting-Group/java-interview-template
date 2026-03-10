@@ -1,4 +1,4 @@
-package com.catalyst.midlevel.model;
+package com.catalyst.interview.model;
 
 import javax.persistence.*;
 import javax.validation.constraints.NotBlank;
