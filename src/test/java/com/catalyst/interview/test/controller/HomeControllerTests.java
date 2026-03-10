@@ -1,8 +1,8 @@
-package com.catalyst.midlevel.test.controller;
+package com.catalyst.interview.test.controller;
 
-import com.catalyst.midlevel.controller.HomeController;
-import com.catalyst.midlevel.model.WelcomeMessage;
-import com.catalyst.midlevel.repository.WelcomeMessageRepository;
+import com.catalyst.interview.controller.HomeController;
+import com.catalyst.interview.model.WelcomeMessage;
+import com.catalyst.interview.repository.WelcomeMessageRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;

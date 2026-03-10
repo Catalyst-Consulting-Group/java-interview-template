@@ -1,6 +1,6 @@
-package com.catalyst.midlevel.repository;
+package com.catalyst.interview.repository;
 
-import com.catalyst.midlevel.model.WelcomeMessage;
+import com.catalyst.interview.model.WelcomeMessage;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface WelcomeMessageRepository extends JpaRepository<WelcomeMessage, Long> {
